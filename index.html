@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nominiq — cute, practical finds for everyday living. Discover useful home, kitchen and lifestyle picks.">
+<meta name="theme-color" content="#fff8f3">
+<title>nominiq | Cute & Useful Finds</title>
+<style>
+:root{--ink:#302b2a;--muted:#756d69;--pink:#f5c9c9;--rose:#d98287;--cream:#fff8f3;--white:#fff;--line:#f0e5df;--sage:#dce8dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit}.wrap{width:min(1100px,92%);margin:auto}
+header{padding:18px 0;border-bottom:1px solid var(--line);background:#fffaf7}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-size:1.55rem;font-weight:800;letter-spacing:1px;text-decoration:none}.brand span{color:var(--rose)}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-size:.92rem}
+.hero{padding:62px 0 48px;text-align:center;background:radial-gradient(circle at 15% 20%,#fbe1dc 0,transparent 28%),radial-gradient(circle at 85% 15%,#e7eee3 0,transparent 26%),var(--cream)}
+.eyebrow{color:var(--rose);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.75rem}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.08;margin:12px auto;max-width:760px}
+.hero p{max-width:610px;margin:16px auto;color:var(--muted)}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;background:var(--rose);color:white;text-decoration:none;font-weight:700;border:0;cursor:pointer}
+.btn.secondary{background:white;color:var(--ink);border:1px solid var(--line)}
+.notice{font-size:.82rem;color:var(--muted);max-width:780px;margin:20px auto 0;padding:12px 16px;background:#fff;border:1px solid var(--line);border-radius:12px}
+section{padding:42px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap;margin-bottom:20px}
+h2{font-size:1.7rem;margin:0}.section-head p{margin:4px 0 0;color:var(--muted)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 22px}
+.filter{border:1px solid var(--line);background:white;border-radius:999px;padding:8px 14px;cursor:pointer;color:var(--muted)}
+.filter.active{background:var(--sage);color:var(--ink);border-color:var(--sage)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.product{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.product[hidden]{display:none}
+.thumb{height:170px;background:linear-gradient(135deg,#f8e5df,#e7eee3);display:grid;place-items:center;font-size:3rem}
+.product:nth-child(3n+2) .thumb{background:linear-gradient(135deg,#f4e6f0,#fff0d9)}
+.product:nth-child(3n) .thumb{background:linear-gradient(135deg,#e5eee8,#f9e9e5)}
+.product-body{padding:16px;display:flex;flex-direction:column;flex:1}
+.tag{font-size:.72rem;text-transform:uppercase;letter-spacing:1px;color:var(--rose);font-weight:700}
+.product h3{font-size:1.05rem;margin:5px 0}.product p{font-size:.88rem;color:var(--muted);margin:0 0 14px}
+.product .btn{margin-top:auto;text-align:center;font-size:.88rem;padding:10px 14px}
+.small{font-size:.76rem;color:var(--muted);margin-top:9px}
+.about{background:#f5eee9;border-radius:22px;padding:28px}
+.about p{color:var(--muted);max-width:760px}
+footer{padding:30px 0 42px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+footer a{color:var(--ink)}
+.disclosure{background:#fff;border:1px solid var(--line);padding:14px;border-radius:12px;margin:16px 0}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.hero{padding:45px 0 35px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr 1fr;gap:10px}.thumb{height:125px;font-size:2.3rem}.product-body{padding:12px}.product h3{font-size:.94rem}.product p{font-size:.8rem}.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#">nominiq<span>♡</span></a>
+<nav><a href="#finds">Shop finds</a><a href="#about">About</a><a href="#disclosure">Disclosure</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">little finds, lovely everyday</div>
+<h1>Useful things that make life feel a little sweeter.</h1>
+<p>Welcome to nominiq — a curated collection of practical home, kitchen and lifestyle finds worth a closer look.</p>
+<div class="actions"><a class="btn" href="#finds">Explore the finds</a><a class="btn secondary" href="#about">Meet nominiq</a></div>
+<div class="notice">Some links on this website are affiliate links. If you buy through them, nominiq may earn a commission at no extra cost to you.</div>
+</div></section>
+<section id="finds"><div class="wrap">
+<div class="section-head"><div><h2>Our little collection</h2><p>Thoughtful picks for everyday routines.</p></div></div>
+<div class="filters" aria-label="Filter products">
+<button class="filter active" data-filter="all">All finds</button>
+<button class="filter" data-filter="kitchen">Kitchen</button>
+<button class="filter" data-filter="home">Home</button>
+<button class="filter" data-filter="lifestyle">Lifestyle</button>
+</div>
+<div class="grid" id="productGrid">
+<!-- Replace each sample card's title, description, emoji and # link with a real product and your own Amazon Associates link. -->
+<article class="product" data-category="kitchen"><div class="thumb">🍓</div><div class="product-body"><div class="tag">Kitchen pick</div><h3>Everyday Kitchen Helper</h3><p>A handy little tool to make meal prep feel simpler.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="home"><div class="thumb">🕯️</div><div class="product-body"><div class="tag">Home pick</div><h3>Cozy Home Essential</h3><p>A simple touch to make your space feel more inviting.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="lifestyle"><div class="thumb">🎀</div><div class="product-body"><div class="tag">Lifestyle pick</div><h3>Daily Routine Favourite</h3><p>A practical find to support your everyday routine.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="kitchen"><div class="thumb">🍵</div><div class="product-body"><div class="tag">Kitchen pick</div><h3>Simple Cooking Essential</h3><p>A useful addition for quick, easy kitchen tasks.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="home"><div class="thumb">🧺</div><div class="product-body"><div class="tag">Home pick</div><h3>Neat & Tidy Organiser</h3><p>Keep everyday items together and easy to find.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="lifestyle"><div class="thumb">📚</div><div class="product-body"><div class="tag">Lifestyle pick</div><h3>Little Everyday Upgrade</h3><p>A small practical pick for home or on the go.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="kitchen"><div class="thumb">🥣</div><div class="product-body"><div class="tag">Kitchen pick</div><h3>Meal Prep Companion</h3><p>Make your cooking and prep routine more convenient.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="home"><div class="thumb">🌷</div><div class="product-body"><div class="tag">Home pick</div><h3>Soft Space Detail</h3><p>A lovely detail for a calm, comfortable corner.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="lifestyle"><div class="thumb">👜</div><div class="product-body"><div class="tag">Lifestyle pick</div><h3>On-the-Go Essential</h3><p>A useful companion for busy days and little errands.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="kitchen"><div class="thumb">🍋</div><div class="product-body"><div class="tag">Kitchen pick</div><h3>Fresh Kitchen Find</h3><p>A practical item to make daily kitchen jobs easier.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="home"><div class="thumb">🪴</div><div class="product-body"><div class="tag">Home pick</div><h3>Home Comfort Favourite</h3><p>A simple pick for a more organised, welcoming home.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="lifestyle"><div class="thumb">🎧</div><div class="product-body"><div class="tag">Lifestyle pick</div><h3>Everyday Tech Accessory</h3><p>A convenient accessory for work, study or downtime.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="kitchen"><div class="thumb">☕</div><div class="product-body"><div class="tag">Kitchen pick</div><h3>Morning Routine Helper</h3><p>A little kitchen upgrade for your morning ritual.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="home"><div class="thumb">🧸</div><div class="product-body"><div class="tag">Home pick</div><h3>Cosy Corner Find</h3><p>A sweet finishing touch for a relaxing space.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+<article class="product" data-category="lifestyle"><div class="thumb">🌼</div><div class="product-body"><div class="tag">Lifestyle pick</div><h3>Little Life Upgrade</h3><p>A useful find selected with everyday living in mind.</p><a class="btn affiliate-link" href="#" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a><div class="small">Sample content — add your own review and product link after approval.</div></div></article>
+</div>
+</div></section>
+<section id="about"><div class="wrap"><div class="about">
+<div class="eyebrow">hello, lovely</div><h2>Welcome to nominiq ♡</h2>
+<p>Nominiq shares useful and delightful finds for everyday living — from kitchen helpers to cosy home details and practical lifestyle favourites. Browse, compare and always check the product page for the latest details before buying.</p>
+</div></div></section>
+<section id="disclosure"><div class="wrap"><h2>Affiliate disclosure</h2>
+<div class="disclosure">This website is being prepared for product recommendations. Affiliate links will be added only after the relevant affiliate programme approves the account.</div>
+<p class="small">Product availability, features and prices can change. Please check the current Amazon listing for the latest information. This site is an independent recommendation website and is not owned by or affiliated with Amazon.</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<strong>nominiq ♡</strong><p>Curated with care. Shop thoughtfully.</p>
+<p><a href="#disclosure">Affiliate disclosure</a> · <a href="#finds">Back to top</a></p>
+<p>© <span id="year"></span> nominiq. All rights reserved.</p>
+</div></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const filters = document.querySelectorAll('.filter');
+const products = document.querySelectorAll('.product');
+filters.forEach(button => button.addEventListener('click', () => {
+  filters.forEach(item => item.classList.remove('active'));
+  button.classList.add('active');
+  const choice = button.dataset.filter;
+  products.forEach(product => product.hidden = choice !== 'all' && product.dataset.category !== choice);
+}));
+</script>
+</body></html>
